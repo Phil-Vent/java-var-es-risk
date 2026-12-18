@@ -1,0 +1,185 @@
+# install and open the necessary libraries#
+2 library ( quantmod )#
+3 library ( openxlsx )#
+4 # choose the overall time window#
+5 from = " 2019 -01 -01 " # customize#
+6 to = " 2023 -12 -31 " # customize#
+7 # choose the stocks ( check Yahoo Finance for the#
+tickers )#
+8 ticker1 = c("^ VOW3 ") # S& P500 # customize#
+9 ticker2 = c(" PFE ") # Apple # customize#
+10 # import data ( daily prices by default )#
+11 getSymbols ( ticker1 , src =" yahoo ", from =as. Date ( from ) ,#
+12 to =as. Date ( to ) )#
+13 getSymbols ( ticker2 , src =" yahoo ", from =as. Date ( from ) ,#
+14 to =as. Date ( to ) )#
+15 data1 = data . frame ( VOW3 )#
+16 data2 = data . frame ( PFE )#
+17 # export data into an Excel file#
+18 write . xlsx ( data1 , ’Asset1 . xlsx ’, rowNames = TRUE )#
+19 write . xlsx ( data2 , ’Asset2 . xlsx ’, rowNames = TRUE )
+# install and open the necessary libraries#
+2 library ( quantmod )#
+3 library ( openxlsx )#
+4 # choose the overall time window#
+5 from = " 2019 -01 -01 " # customize#
+6 to = " 2023 -12 -31 " # customize#
+7 # choose the stocks ( check Yahoo Finance for the#
+tickers )#
+8 ticker1 = c("^ GSPC ") # S& P500 # customize#
+9 ticker2 = c(" AAPL ") # Apple # customize#
+10 # import data ( daily prices by default )#
+11 getSymbols ( ticker1 , src =" yahoo ", from =as. Date ( from ) ,#
+12 to =as. Date ( to ) )#
+13 getSymbols ( ticker2 , src =" yahoo ", from =as. Date ( from ) ,#
+14 to =as. Date ( to ) )#
+15 data1 = data . frame ( GSPC )#
+16 data2 = data . frame ( AAPL )#
+17 # export data into an Excel file#
+18 write . xlsx ( data1 , ’Asset1 . xlsx ’, rowNames = TRUE )#
+19 write . xlsx ( data2 , ’Asset2 . xlsx ’, rowNames = TRUE )
+# install and open the necessary libraries#
+library ( quantmod )#
+library ( openxlsx )#
+# choose the overall time window#
+from = " 2019 -01 -01 " # customize#
+to = " 2023 -12 -31 " # customize#
+# choose the stocks ( check Yahoo Finance for the#
+tickers )#
+ticker1 = c("^ VOW3.DE ") # S& P500 # customize#
+ticker2 = c(" PFE ") # Apple # customize#
+# import data ( daily prices by default )#
+getSymbols ( ticker1 , src =" yahoo ", from =as. Date ( from ) ,#
+to =as. Date ( to ) )#
+getSymbols ( ticker2 , src =" yahoo ", from =as. Date ( from ) ,#
+to =as. Date ( to ) )#
+data1 = data . frame ( VOW3.DE )#
+data2 = data . frame ( PFE )#
+# export data into an Excel file#
+write . xlsx ( data1 , ’Asset1 . xlsx ’, rowNames = TRUE )#
+write . xlsx ( data2 , ’Asset2 . xlsx ’, rowNames = TRUE )
+# install and open the necessary libraries#
+library ( quantmod )#
+library ( openxlsx )#
+# choose the overall time window#
+from = " 2019 -01 -01 " # customize#
+to = " 2023 -12 -31 " # customize#
+# choose the stocks ( check Yahoo Finance for the tickers )#
+ticker1 = c("VOW3.DE ") # S& P500 # customize#
+ticker2 = c(" PFE ") # Apple # customize#
+# import data ( daily prices by default )#
+getSymbols ( ticker1 , src =" yahoo ", from =as. Date ( from ) ,#
+to =as. Date ( to ) )#
+getSymbols ( ticker2 , src =" yahoo ", from =as. Date ( from ) ,#
+to =as. Date ( to ) )#
+data1 = data . frame ( VOW3.DE )#
+data2 = data . frame ( PFE )#
+# export data into an Excel file#
+write . xlsx ( data1 , ’Asset1 . xlsx ’, rowNames = TRUE )#
+write . xlsx ( data2 , ’Asset2 . xlsx ’, rowNames = TRUE )
+# install and open the necessary libraries#
+library ( quantmod )#
+library ( openxlsx )#
+# choose the overall time window#
+from = " 2019 -01 -01 " # customize#
+to = " 2023 -12 -31 " # customize#
+# choose the stocks ( check Yahoo Finance for the tickers )#
+ticker1 = c("VOW3.DE ") # S& P500 # customize#
+ticker2 = c(" PFE ") # Apple # customize#
+# import data ( daily prices by default )#
+getSymbols ( ticker1 , src =" yahoo ", from =as. Date ( from ) , to =as. Date ( to ) )#
+getSymbols ( ticker2 , src =" yahoo ", from =as. Date ( from ) , to =as. Date ( to ) )#
+data1 = data . frame ( VOW3.DE )#
+data2 = data . frame ( PFE )#
+# export data into an Excel file#
+write . xlsx ( data1 , ’Asset1 . xlsx ’, rowNames = TRUE )#
+write . xlsx ( data2 , ’Asset2 . xlsx ’, rowNames = TRUE )
+# install and open the necessary libraries#
+library ( quantmod )#
+library ( openxlsx )#
+# choose the overall time window#
+from = " 2019 -01 -01 " # customize#
+to = " 2023 -12 -31 " # customize#
+# choose the stocks ( check Yahoo Finance for the tickers )#
+ticker1 = c("VOW3.DE") # S& P500 # customize#
+ticker2 = c("PFE") # Apple # customize#
+# import data ( daily prices by default )#
+getSymbols ( ticker1 , src =" yahoo ", from =as.Date ( from ) , to =as.Date ( to ) )#
+getSymbols ( ticker2 , src =" yahoo ", from =as.Date ( from ) , to =as.Date ( to ) )#
+data1 = data . frame ( VOW3.DE )#
+data2 = data . frame ( PFE )#
+# export data into an Excel file#
+write.xlsx ( data1 , ’Asset1.xlsx ’, rowNames = TRUE )#
+write.xlsx ( data2 , ’Asset2.xlsx ’, rowNames = TRUE )
+# install and open the necessary libraries#
+library (quantmod)#
+library (openxlsx)#
+# choose the overall time window#
+from = " 2019 -01 -01 " # customize#
+to = " 2023 -12 -31 " # customize#
+# choose the stocks ( check Yahoo Finance for the tickers )#
+ticker1 = c("VOW3.DE") # S& P500 # customize#
+ticker2 = c("PFE") # Apple # customize#
+# import data ( daily prices by default )#
+getSymbols (ticker1 , src ="yahoo", from =as.Date(from) , to =as.Date(to))#
+getSymbols ( ticker2 , src ="yahoo", from =as.Date(from) , to =as.Date(to))#
+data1 = data . frame (VOW3.DE)#
+data2 = data . frame (PFE)#
+# export data into an Excel file#
+write.xlsx (data1 , ’Asset1.xlsx ’, rowNames = TRUE)#
+write.xlsx (data2 , ’Asset2.xlsx ’, rowNames = TRUE)
+>library (quantmod)#
+library (openxlsx)
+# install and open the necessary libraries#
+library (quantmod)#
+library (openxlsx)#
+# choose the overall time window#
+from = " 2019 -01 -01 " # customize#
+to = " 2023 -12 -31 " # customize#
+# choose the stocks ( check Yahoo Finance for the tickers )#
+ticker1 = c("VOW3.DE") # S& P500 # customize#
+ticker2 = c("PFE") # Apple # customize#
+# import data ( daily prices by default )#
+getSymbols (ticker1 , src ="yahoo", from =as.Date(from) , to =as.Date(to))#
+getSymbols ( ticker2 , src ="yahoo", from =as.Date(from) , to =as.Date(to))#
+data1 = data . frame (VOW3.DE)#
+data2 = data . frame (PFE)#
+# export data into an Excel file#
+write.xlsx (data1 , ’Asset1.xlsx ’, rowNames = TRUE)#
+write.xlsx (data2 , ’Asset2.xlsx ’, rowNames = TRUE)
+install.packages("quantmod")
+install.packages("openxlsx")
+# install and open the necessary libraries#
+library (quantmod)#
+library (openxlsx)#
+# choose the overall time window#
+from = " 2019 -01 -01 " # customize#
+to = " 2023 -12 -31 " # customize#
+# choose the stocks ( check Yahoo Finance for the tickers )#
+ticker1 = c("VOW3.DE") # S& P500 # customize#
+ticker2 = c("PFE") # Apple # customize#
+# import data ( daily prices by default )#
+getSymbols (ticker1 , src ="yahoo", from =as.Date(from) , to =as.Date(to))#
+getSymbols ( ticker2 , src ="yahoo", from =as.Date(from) , to =as.Date(to))#
+data1 = data . frame (VOW3.DE)#
+data2 = data . frame (PFE)#
+# export data into an Excel file#
+write.xlsx (data1 , ’Asset1.xlsx ’, rowNames = TRUE)#
+write.xlsx (data2 , ’Asset2.xlsx ’, rowNames = TRUE)
+> # install and open the necessary libraries#
+library (quantmod)#
+library (openxlsx)#
+# choose the overall time window#
+from = " 2019-01-01 " # customize#
+to = " 2023-12-31 " # customize#
+# choose the stocks ( check Yahoo Finance for the tickers )#
+ticker1 = c("VOW3.DE") # S& P500 # customize#
+ticker2 = c("PFE") # Apple # customize#
+# import data ( daily prices by default )#
+getSymbols (ticker1 , src ="yahoo", from =as.Date(from) , to=as.Date(to))#
+getSymbols ( ticker2 , src ="yahoo", from =as.Date(from) , to=as.Date(to))#
+data1 = data.frame (VOW3.DE)#
+data2 = data.frame (PFE)#
+# export data into an Excel file#
+write.xlsx (data1 , "Asset1.xlsx", rowNames = TRUE)#
+write.xlsx (data2 , "Asset2.xlsx", rowNames = TRUE)
